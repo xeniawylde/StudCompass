@@ -3,7 +3,7 @@ import streamlit as st
 # Настройка страницы
 st.set_page_config(page_title="СтудКомпас", page_icon="🧭", layout="wide")
 
-# --- КРАСИВЫЙ CSS ДЛЯ БОКОВОЙ ПАНЕЛИ ---
+# css боковой панели
 st.markdown("""
 <style>
     /* Стили для боковой панели */
@@ -51,7 +51,7 @@ st.markdown("""
 </style>
 """, unsafe_allow_html=True)
 
-# --- ДОБАВЛЯЕМ ЗАГОЛОВОК В САЙДБАР ---
+# заголовок в сайтбар
 # Используем st.sidebar для вывода контента слева
 st.sidebar.markdown('<div class="sidebar-title">🧭 СтудКомпас</div>', unsafe_allow_html=True)
 
@@ -64,9 +64,7 @@ page_timer = st.Page("pages/3_Таймер.py", title="Таймер", icon="🍅
 
 pg = st.navigation([page_home, page_schedule, page_session, page_timer])
 
-# --- ФУТЕР (внизу сайдбара) ---
-st.sidebar.markdown("---")
-st.sidebar.info("💡 Проект для конкурса. Выполнила студентка группы 11ОП.")
+
 
 # Запускаем выбранную страницу
 pg.run()
