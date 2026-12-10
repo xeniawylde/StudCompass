@@ -143,7 +143,7 @@ def update_status(question_id, new_status):
 def get_random_question(subject_id):
     con = sqlite3.connect('database.db', isolation_level=None)
     cursor = con.cursor()
-    # ORDER BY RANDOM() выбирает случайную строку, LIMIT 1 берет только одну
+    # ORDER BY RANDOM() выбирает случайную строку LIMIT 1 берет только одну
     cursor.execute('SELECT * FROM questions WHERE subject_id = ? ORDER BY RANDOM() LIMIT 1', (subject_id,))
     row = cursor.fetchone()
     con.close()
@@ -160,10 +160,10 @@ def delete_subject(subject_id):
     con = sqlite3.connect('database.db', isolation_level=None)
     cursor = con.cursor()
     
-    # 1. Сначала удаляем все вопросы, привязанные к этой папке
+    # сначала удаляем все вопросы привязанные к этой папке
     cursor.execute('DELETE FROM questions WHERE subject_id = ?', (subject_id,))
     
-    # 2. Потом удаляем саму папку
+    # потом удаляем папку
     cursor.execute('DELETE FROM subjects WHERE id = ?', (subject_id,))
     
     con.commit()

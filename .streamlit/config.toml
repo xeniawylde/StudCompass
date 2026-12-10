@@ -1,7 +1,6 @@
 [theme]
-base="light"
-primaryColor="#4A90E2" # Приятный синий цвет для кнопок
-backgroundColor="#F8F9FA" # Светло-серый фон (не белый, чтобы глаза не резало)
-secondaryBackgroundColor="#FFFFFF" # Белый для карточек
-textColor="#262730"
+primaryColor="#E59866" 
+backgroundColor="#F4F6F8"
+secondaryBackgroundColor="#1F2937" 
+textColor="#2C3E50"
 font="sans-serif"
